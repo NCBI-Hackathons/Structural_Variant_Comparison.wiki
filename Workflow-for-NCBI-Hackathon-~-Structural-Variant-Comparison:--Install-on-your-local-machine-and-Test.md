@@ -170,12 +170,11 @@ _Will convert the shell script part of this step into a wrapper script_
     cat gene2refseq_9606_uniq_gene_id  | tab2gvf.pl -i chr_accession_chr_num > ch_grch38_uniq_gene_id
 
 
-## 12. Annotate RGR GVF file with data from RefSeq Gene
-    regions with overlapping genes: gvf_annotation.py
+## 12. Annotate RGR GVF file with genes from RefSeq: gvf_annotation.py
 
     python gvf_annotation.py ch_grch38_uniq_gene_id.gvf duplication_dbVar.gvf 5 dbVar_duplications_and_RefSeq.gvf
 
-    # command line arguments fo gvf_annotation.py:
+    # command line arguments for gvf_annotation.py:
         1) gvf file with annotations
         2) file to be annotated ~ eg duplication_dbVar.gvf which contains dbVar variant_calls
            with variant_type of duplication
