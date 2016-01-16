@@ -15,9 +15,9 @@
         source ~/myenv/bin/activate             # note: to deactivate virtualenv just type: deactivate
 
 
-## 4.  Install Python packages from requirement.txt in virtualenv
+## 4.  Install Python packages from requirements.txt in virtualenv
 
-        pip install -r ~/Structural_Variant_Comparison/py/requirement.txt
+        pip install -r ~/Structural_Variant_Comparison/py/requirements.txt
 
 ## 5.  Create human dbVar dump.
 
