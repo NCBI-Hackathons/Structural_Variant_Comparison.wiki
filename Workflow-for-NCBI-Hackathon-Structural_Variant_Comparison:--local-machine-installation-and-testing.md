@@ -58,41 +58,41 @@ Version: 1.0
 
 **Parameters**: All parameters are optional
 
-**count:**
+**-count:**
 a:b <OR> :b <OR> a:
 Range of variant count within the search position. 
 Defined by up to 2 integers a and b (0<=a<=b), with a “:” in between. 
 Default is “:”
 
-**range:**
+**-range:**
 a:b <OR> :b <OR> a:
 Range of searching position. 
 Defined by up to 2 integers a and b (0<=a<=b), with a “:” in between. 
 Default is “:”
 
-**size:**
+**-size:**
 a:b <OR> :b <OR> a:
 Range of variant size (in base pair). 
 Defined by up to 2 integers a and b (0<=a<=b), with a “:” in between. 
 Default is “:”
 
-**chr:**
+**-chr:**
 X Y 1 2 3 ...
 Targeted chromosome(s). 
 Default is all chromosomes
 
-**type:**
+**-type:**
 type1 type2 ...
 Type of the variant you want to collect. 
 Default is all variant types. 
 Please see the list of all variant type below.
 
-**output:**
+**-output:**
 output_directory
 Your output directory. 
 Default is your current working directory
 
-**config:**
+**-config:**
 configuration_file
 Switch to config-mode. This mode requires a CFG file that contains the parameters under section “filter”
 You can set these parameters with or without a configuration file. 
