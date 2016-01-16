@@ -149,6 +149,8 @@ Collect all translocations of larger than 3kb on chromosome X and Y within a ran
 
 ## 10. create file of chr_accession and chr_num
 
+_Will convert this step into a script_
+
     copy paste chr accession data from following url into file: chr_accession_hash
     http://www.ncbi.nlm.nih.gov/projects/genome/assembly/grc/human/data/
 
@@ -156,6 +158,8 @@ Collect all translocations of larger than 3kb on chromosome X and Y within a ran
 
 
 ## 11. convert RefSeq gene to GVF file: tab2gvf.pl
+
+_Will convert the shell script part of this step into a wrapper script_
 
     wget ftp://ftp.ncbi.nih.gov/gene/DATA/gene2refseq.gz
     zgrep -P '^9606\t' gene2refseq.gz > ~/gene2refseq_9606_data
@@ -168,7 +172,6 @@ Collect all translocations of larger than 3kb on chromosome X and Y within a ran
 
 ## 12. Add external annotation to RGR GVF file with data from RefSeqGene.gvf
     regions with overlapping genes: gvf_annotation.py
-
 
     python gvf_annotation.py ch_grch38_uniq_gene_id.gvf duplication_dbVar.gvf 5 RefSeq_Gene_2.gvf
 
