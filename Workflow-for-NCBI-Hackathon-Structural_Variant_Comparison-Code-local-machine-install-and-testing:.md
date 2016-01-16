@@ -60,32 +60,43 @@ Parameters: All parameters are optional
 
 count
 a:b <OR> :b <OR> a:
-Range of variant count within the search position. Defined by up to 2 integers a and b (0<=a<=b), with a “:” in between. Default is “:”
+Range of variant count within the search position. 
+Defined by up to 2 integers a and b (0<=a<=b), with a “:” in between. 
+Default is “:”
 
 range
 a:b <OR> :b <OR> a:
-Range of searching position. Defined by up to 2 integers a and b (0<=a<=b), with a “:” in between. Default is “:”
+Range of searching position. 
+Defined by up to 2 integers a and b (0<=a<=b), with a “:” in between. 
+Default is “:”
 
 size
 a:b <OR> :b <OR> a:
-Range of variant size (in base pair). Defined by up to 2 integers a and b (0<=a<=b), with a “:” in between. Default is “:”
+Range of variant size (in base pair). 
+Defined by up to 2 integers a and b (0<=a<=b), with a “:” in between. 
+Default is “:”
 
 chr
 X Y 1 2 3 ...
-Targeted chromosome(s). Default is all chromosomes
+Targeted chromosome(s). 
+Default is all chromosomes
 
 type
 type1 type2 ...
-Type of the variant you want to collect. Default is all variant types. Please find the list of all variant type at the end of this document
+Type of the variant you want to collect. 
+Default is all variant types. 
+Please see the list of all variant type below.
 
 output
 output_directory
-Your output directory. Default is your current working directory
+Your output directory. 
+Default is your current working directory
 
 config
 configuration_file
 Switch to config-mode. This mode requires a CFG file that contains the parameters under section “filter”
-You can set these parameters with or without a configuration file. If you use configuration file, please put all options under section “filter”.
+You can set these parameters with or without a configuration file. 
+If you use configuration file, please put all options under section “filter”.
 
 Output of this tool includes:
 filtered_data.gvf - the filtered regions
@@ -112,21 +123,21 @@ tandem_duplication
 Command line examples: [WITHOUT CONFIGURATION FILE]
 
 Collect all regions on chromosome 17 and 18:
-<>>>filter_rg_gvf.py -chr 17 18>
+  filter_rg_gvf.py -chr 17 18
 
 Collect all non-variant regions on chromosome X and Y:
->>>filter_rg_gvf.py -chr X Y -count 0:0 
+  filter_rg_gvf.py -chr X Y -count 0:0 
 
 Collect all variants on chromosome X and Y within the first 2Mb:
->>>filter_rg_gvf.py -chr X Y -range :2000000
+  filter_rg_gvf.py -chr X Y -range :2000000
 
 Collect all translocations of exact 3.7kb on chromosome X and Y within a range of 2-7Mb and having variant count no less than 50:
->>>filter_rg_gvf.py -range 2000000:7000000 -type interchromosomal_translocation intrachromosomal_translocation -count 50: -chr X Y -size 3700:3700
+  filter_rg_gvf.py -range 2000000:7000000 -type interchromosomal_translocation intrachromosomal_translocation -count 50: -chr X Y -size 3700:3700
 
 Command line examples: [WITH CONFIGURATION FILE:]
 
 Collect all translocations of larger than 3kb on chromosome X and Y within a range of 2-7Mb and having variant count no less than 50. All outputs are put in folder “project”
->>>filter_rg_gvf -config example.cfg
+  filter_rg_gvf -config example.cfg
 
 Content of “example.cfg”:
 [Line1]	[filter]
