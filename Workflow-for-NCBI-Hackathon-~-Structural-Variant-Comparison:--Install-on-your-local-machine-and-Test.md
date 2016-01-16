@@ -1,5 +1,5 @@
 
-## 1.  Clone Structural_Variant_Comparison project from github to run on your local machine.
+## 1.  Clone Structural_Variant_Comparison project from github to run on your local machine
 
         cd ${HOME}
         git clone https://github.com/NCBI-Hackathons/Structural_Variant_Comparison
@@ -10,7 +10,7 @@
         /opt/python-all/bin/virtualenv2.7env   $HOME/myenv      # create Python 2.7env virtualenv.
 
 
-## 3.  Activate virtualenv:
+## 3.  Activate virtualenv
 
         source ~/myenv/bin/activate             # note: to deactivate virtualenv just type: deactivate
 
@@ -19,7 +19,7 @@
 
         pip install -r ~/Structural_Variant_Comparison/py/requirements.txt
 
-## 5.  Create human dbVar dump.
+## 5.  Create human dbVar dump
 
     Download study variant_call tab.gz files from dbVar ftp site:
 
@@ -34,7 +34,7 @@
         cd ~/Structural_Variant_Comparison_run_directory/
         python merge_data.py    # creates sub-directory merge_data with file for each study under ~/dbVar
 
-## 7.  make_gvf_and_bedgraph.py    # Generate Reference Genome Region (RGR) GVF and BED
+## 7.  make_gvf_and_bedgraph.py: Generate Reference Genome Region (RGR) GVF and BED
 
     <Where is make_gvf_and_bedgraph.py located, please?
      Please provide details of how this code is run.>
@@ -54,7 +54,7 @@
 
 **Description**:  
 Filtering RG GVF by chromosomes, positions, variant types, region size and counts. Output is written in GVF format.
-Version: 1.0
+Version: 1.0.
 
 **Parameters**: All parameters are optional
 
