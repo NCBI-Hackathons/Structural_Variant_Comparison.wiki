@@ -1,5 +1,5 @@
 
-## 1.  Clone project from github to your local machine so that you can run the code locally.
+## 1.  Clone Structural_Variant_Comparison project from github to run on your local machine.
 
         cd ${HOME}
         git clone https://github.com/NCBI-Hackathons/Structural_Variant_Comparison
@@ -7,7 +7,7 @@
 
 ## 2.  Create a virtualenv for Python
 
-        /opt/python-all/bin/virtualenv2.7env   $HOME/myenv      # creates a Python 2.7env virtualenv.
+        /opt/python-all/bin/virtualenv2.7env   $HOME/myenv      # create Python 2.7env virtualenv.
 
 
 ## 3.  Activate virtualenv:
