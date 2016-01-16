@@ -41,9 +41,9 @@
 
      It looks like the output directories for the gvf and bedgraph files are here:
 
-        ubuntu@ip-172-16-241-39:~/output_gvf$                   # dbVar variant files by var_type to be
-                                                                # annotated by gvf_annotation.py with RefSeq2
-        ubuntu@ip-172-16-241-39:~/output_bedgraph$              # dbVar variant files, 1 per var_type
+        ubuntu:~/output_gvf$                   # dbVar variant files by var_type to be
+                                               # annotated by gvf_annotation.py with RefSeq2
+        ubuntu:~/output_bedgraph$              # dbVar variant files, 1 per var_type
 
 
 ## 8.  Generate RGR summary statistics: Analytic.py
@@ -185,7 +185,7 @@ _Will convert the shell script part of this step into a wrapper script_
 
      <It looks like this is probably accomplished with scripts
       in this directory:
-        ubuntu@ip-172-16-241-39:~/Structural_Variant_Comparison/scripts$
+        ubuntu:~/Structural_Variant_Comparison/scripts$
       Please provide details on how these scripts should be run.>
 
 ## 14. Load wig file into SViewer to show histogram of RGR against GRCh38 reference genome
