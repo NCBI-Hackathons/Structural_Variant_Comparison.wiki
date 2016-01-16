@@ -36,14 +36,30 @@
 
 ## 7.  Generate Reference Genome Region (RGR) GVF and BED files: make_gvf_and_bedgraph.py
 
-    <Where is make_gvf_and_bedgraph.py located, please?
-     Please provide details of how this code is run.>
+make_gvf_and_bedgraph.py, version: 1.0.0.
 
-     It looks like the output directories for the gvf and bedgraph files are here:
+Description:  This script is to calculate the variant call count for each RG
+based on variant types, and generate GVF and BedGraph files for visualization
+purposes.
 
-        ubuntu:~/output_gvf$                   # dbVar variant files by var_type to be
-                                               # annotated by gvf_annotation.py with RefSeq2
-        ubuntu:~/output_bedgraph$              # dbVar variant files, 1 per var_type
+Dependencies: HTSeq, pandas
+
+**Parameters**:
+
+**--chromsize | -r:**
+--chromsize GRCh38_chromosome_size_file
+
+**--variantfile | -v:**
+--variantfile variant_calls_files
+
+
+**--outdir | -o:**
+--outdir output_directory                      # will contain, eg: 
+                                               # 1) duplication_dbVar.gvf which contains dbVar variant_calls
+                                               # with variant_type of duplication.  Files of this type will be
+                                               # annotated by gvf_annotation.py with RefSeq2 in the annotation
+                                               # step below
+                                               # 2) dbVar variant files, 1 per var_type for visualization
 
 
 ## 8.  Generate RGR summary statistics: Analytic.py
