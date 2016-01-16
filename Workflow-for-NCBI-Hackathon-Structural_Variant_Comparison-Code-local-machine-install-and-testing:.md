@@ -52,100 +52,100 @@
 
 ## 9.  filter_rg_gvf.py: search and filtering RG GVF
 
-Description:  
+**Description**:  
 Filtering RG GVF by chromosomes, positions, variant types, region size and counts. Output is written in GVF format.
 Version: 1.0
 
-Parameters: All parameters are optional
+**Parameters**: All parameters are optional
 
-count
+**count:**
 a:b <OR> :b <OR> a:
 Range of variant count within the search position. 
 Defined by up to 2 integers a and b (0<=a<=b), with a “:” in between. 
 Default is “:”
 
-range
+**range:**
 a:b <OR> :b <OR> a:
 Range of searching position. 
 Defined by up to 2 integers a and b (0<=a<=b), with a “:” in between. 
 Default is “:”
 
-size
+**size:**
 a:b <OR> :b <OR> a:
 Range of variant size (in base pair). 
 Defined by up to 2 integers a and b (0<=a<=b), with a “:” in between. 
 Default is “:”
 
-chr
+**chr:**
 X Y 1 2 3 ...
 Targeted chromosome(s). 
 Default is all chromosomes
 
-type
+**type:**
 type1 type2 ...
 Type of the variant you want to collect. 
 Default is all variant types. 
 Please see the list of all variant type below.
 
-output
+**output:**
 output_directory
 Your output directory. 
 Default is your current working directory
 
-config
+**config:**
 configuration_file
 Switch to config-mode. This mode requires a CFG file that contains the parameters under section “filter”
 You can set these parameters with or without a configuration file. 
 If you use configuration file, please put all options under section “filter”.
 
-Output of this tool includes:
+**Output of this tool includes:**
 filtered_data.gvf - the filtered regions
 
-List of all variant types that can be imported:
-alu_insertion
-complex
-complex_substitution
-copy_number_gain
-copy_number_loss
-copy_number_variation
-deletion
-duplication
-indel
-insertion
-interchromosomal_translocation
-intrachromosomal_translocation
-inversion
-mobile_element_insertion
-novel_sequence_insertion
-sequence_alteration
-tandem_duplication
+**List of all variant types that can be imported:**
+* alu_insertion
+* complex
+* complex_substitution
+* copy_number_gain
+* copy_number_loss
+* copy_number_variation
+* deletion
+* duplication
+* indel
+* insertion
+* interchromosomal_translocation
+* intrachromosomal_translocation
+* inversion
+* mobile_element_insertion
+* novel_sequence_insertion
+* sequence_alteration
+* tandem_duplication
 
-Command line examples: [WITHOUT CONFIGURATION FILE]
+**Command line examples: [WITHOUT CONFIGURATION FILE]**
 
 Collect all regions on chromosome 17 and 18:
-  filter_rg_gvf.py -chr 17 18
+  > filter_rg_gvf.py -chr 17 18
 
 Collect all non-variant regions on chromosome X and Y:
-  filter_rg_gvf.py -chr X Y -count 0:0 
+  > filter_rg_gvf.py -chr X Y -count 0:0 
 
 Collect all variants on chromosome X and Y within the first 2Mb:
-  filter_rg_gvf.py -chr X Y -range :2000000
+  > filter_rg_gvf.py -chr X Y -range :2000000
 
 Collect all translocations of exact 3.7kb on chromosome X and Y within a range of 2-7Mb and having variant count no less than 50:
-  filter_rg_gvf.py -range 2000000:7000000 -type interchromosomal_translocation intrachromosomal_translocation -count 50: -chr X Y -size 3700:3700
+  > filter_rg_gvf.py -range 2000000:7000000 -type interchromosomal_translocation intrachromosomal_translocation -count 50: -chr X Y -size 3700:3700
 
-Command line examples: [WITH CONFIGURATION FILE:]
+**Command line examples: [WITH CONFIGURATION FILE:]**
 
 Collect all translocations of larger than 3kb on chromosome X and Y within a range of 2-7Mb and having variant count no less than 50. All outputs are put in folder “project”
-  filter_rg_gvf -config example.cfg
+  > filter_rg_gvf -config example.cfg
 
-Content of “example.cfg”:
-[Line1]	[filter]
-[Line2]	range = 2000000:7000000
-[Line3]	chr = X Y
-[Line4] size = 3000:
-[Line5] count = 50:
-[Line6] type = interchromosomal_translocation intrachromosomal_translocation
+**Content of “example.cfg”:**
+* [Line1]	[filter]
+* [Line2]	range = 2000000:7000000
+* [Line3]	chr = X Y
+* [Line4] size = 3000:
+* [Line5] count = 50:
+* [Line6] type = interchromosomal_translocation intrachromosomal_translocation
 
 ## 10. create file of chr_accession and chr_num
 
