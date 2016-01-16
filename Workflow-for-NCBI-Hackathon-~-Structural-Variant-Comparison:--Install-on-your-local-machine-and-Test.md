@@ -56,7 +56,7 @@
 Filtering RG GVF by chromosomes, positions, variant types, region size and counts. Output is written in GVF format.
 Version: 1.0.
 
-**Parameters**: All parameters are optional
+**Parameters (all are optional):** 
 
 **-count:**
 a:b <OR> :b <OR> a:
