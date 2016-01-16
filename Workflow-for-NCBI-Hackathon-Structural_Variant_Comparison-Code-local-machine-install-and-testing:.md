@@ -112,7 +112,7 @@ tandem_duplication
 Command line examples: [WITHOUT CONFIGURATION FILE]
 
 Collect all regions on chromosome 17 and 18:
->>>filter_rg_gvf.py -chr 17 18
+<>>>filter_rg_gvf.py -chr 17 18>
 
 Collect all non-variant regions on chromosome X and Y:
 >>>filter_rg_gvf.py -chr X Y -count 0:0 
