@@ -34,7 +34,7 @@
         cd ~/Structural_Variant_Comparison_run_directory/
         python merge_data.py    # creates sub-directory merge_data with file for each study under ~/dbVar
 
-## 7.  make_gvf_and_bedgraph.py    # Generate RGR GVF and BED
+## 7.  make_gvf_and_bedgraph.py    # Generate Reference Genome Region (RGR) GVF and BED
 
     <Where is make_gvf_and_bedgraph.py located, please?
      Please provide details of how this code is run.>
@@ -50,7 +50,7 @@
 
      <Please provide details of how this code is run.>
 
-## 9.  filter_rg_gvf.py: search and filtering RG GVF
+## 9.  filter_rg_gvf.py: search and filtering Reference Genome (RG) GVF
 
 **Description**:  
 Filtering RG GVF by chromosomes, positions, variant types, region size and counts. Output is written in GVF format.
