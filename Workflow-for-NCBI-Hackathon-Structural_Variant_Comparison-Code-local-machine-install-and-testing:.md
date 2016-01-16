@@ -1,5 +1,3 @@
-# Workflow for testing dbVar NCBI Hackathon Code and for running code on a user's local machine:
-
 
 ## 1.  Clone project from github to your local machine so that you can run the code locally.
 
