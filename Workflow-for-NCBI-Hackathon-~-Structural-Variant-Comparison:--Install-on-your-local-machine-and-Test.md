@@ -5,9 +5,9 @@
         git clone https://github.com/NCBI-Hackathons/Structural_Variant_Comparison
 
 
-## 2.  Create a virtualenv for Python
+## 2.  Create a virtualenv for Python. If you're not familiar with `virtualenv`, please see http://www.dabapps.com/blog/introduction-to-pip-and-virtualenv-python/
 
-        /opt/python-all/bin/virtualenv2.7env   $HOME/myenv      # create Python 2.7env virtualenv.
+        virtualenv2.7   $HOME/myenv      # create Python 2.7 virtualenv.
 
 
 ## 3.  Activate virtualenv
