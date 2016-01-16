@@ -29,12 +29,12 @@
 
       ~/dbvar/Homo_sapiens/by_study/*/tab/*variant_call.*.germline.tab.gz
 
-## 6.  Run merge_data.py on human dbVar dump files for all studies (default), or by study_id
+## 6.  Merge human dbVar dump files for all studies (default), or by study_id: merge_data.py
 
         cd ~/Structural_Variant_Comparison_run_directory/
         python merge_data.py    # creates sub-directory merge_data with file for each study under ~/dbVar
 
-## 7.  make_gvf_and_bedgraph.py: Generate Reference Genome Region (RGR) GVF and BED
+## 7.  Generate Reference Genome Region (RGR) GVF and BED files: make_gvf_and_bedgraph.py
 
     <Where is make_gvf_and_bedgraph.py located, please?
      Please provide details of how this code is run.>
@@ -46,11 +46,11 @@
         ubuntu@ip-172-16-241-39:~/output_bedgraph$              # dbVar variant files, 1 per var_type
 
 
-## 8.  Analytic.py: generate RGR summary statistics
+## 8.  Generate RGR summary statistics: Analytic.py
 
      <Please provide details of how this code is run.>
 
-## 9.  filter_rg_gvf.py: search and filtering Reference Genome (RG) GVF
+## 9.  Search and filter Reference Genome (RG) GVF: filter_rg_gvf.py
 
 **Description**:  
 Filtering RG GVF by chromosomes, positions, variant types, region size and counts. Output is written in GVF format.
@@ -147,7 +147,7 @@ Collect all translocations of larger than 3kb on chromosome X and Y within a ran
 * [Line5] count = 50:
 * [Line6] type = interchromosomal_translocation intrachromosomal_translocation
 
-## 10. create file of chr_accession and chr_num
+## 10. Create file of chr_accession and chr_num
 
 _Will convert this step into a script_
 
@@ -157,7 +157,7 @@ _Will convert this step into a script_
     cat chr_accession_hash | awk '{ print $4, "\t", $1 }' > chr_accession_chr_num
 
 
-## 11. convert RefSeq gene to GVF file: tab2gvf.pl
+## 11. Create Annotation GVF file from RefSeq gene: tab2gvf.pl
 
 _Will convert the shell script part of this step into a wrapper script_
 
@@ -170,17 +170,17 @@ _Will convert the shell script part of this step into a wrapper script_
     cat gene2refseq_9606_uniq_gene_id  | tab2gvf.pl -i chr_accession_chr_num > ch_grch38_uniq_gene_id
 
 
-## 12. Add external annotation to RGR GVF file with data from RefSeqGene.gvf
+## 12. Annotate RGR GVF file with data from RefSeq Gene
     regions with overlapping genes: gvf_annotation.py
 
-    python gvf_annotation.py ch_grch38_uniq_gene_id.gvf duplication_dbVar.gvf 5 RefSeq_Gene_2.gvf
+    python gvf_annotation.py ch_grch38_uniq_gene_id.gvf duplication_dbVar.gvf 5 dbVar_duplications_and_RefSeq.gvf
 
     # command line arguments fo gvf_annotation.py:
         1) gvf file with annotations
         2) file to be annotated ~ eg duplication_dbVar.gvf which contains dbVar variant_calls
            with variant_type of duplication
         3) max number of gene matches to use in annotation
-        4) output file
+        4) output file containing dbVar variants and overlapping RefSeq Genes  
 
 ## 13. convert RGR GVF to sequence viewer wig file:
 
