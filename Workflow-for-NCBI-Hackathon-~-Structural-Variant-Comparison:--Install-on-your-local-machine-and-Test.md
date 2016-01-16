@@ -182,14 +182,14 @@ _Will convert the shell script part of this step into a wrapper script_
         3) max number of gene matches to use in annotation
         4) output file containing dbVar variants and overlapping RefSeq Genes  
 
-## 13. convert RGR GVF to sequence viewer wig file:
+## 13. Convert RGR GVF to sequence viewer wig file:
 
      <It looks like this is probably accomplished with scripts
       in this directory:
         ubuntu@ip-172-16-241-39:~/Structural_Variant_Comparison/scripts$
       Please provide details on how these scripts should be run.>
 
-## 14. load wig file into SViewer to show histogram of RGR against GRCh38 reference genome
+## 14. Load wig file into SViewer to show histogram of RGR against GRCh38 reference genome
 
       Will provide instructions
 
