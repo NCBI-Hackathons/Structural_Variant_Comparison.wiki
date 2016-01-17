@@ -33,6 +33,12 @@ Please note that this step may take a fairly long time depending on how many pac
 
 ## 6.  Merge human dbVar dump files for all studies (default), or by study_id: merge_data.py
 
+merge_data.py, version: 1.0.
+
+**Description:**
+
+This script is for collecting and merging the variant data from dbVar. For each study, variant data remap (and submitted) on reference genome GRCh38 is collected and put in a TAB delimited file. Output consists of 10 columns: (1) variant accession id, (2) variant type, (3) chromosome number, (4) outer start, (5) start, (6) inner start, (7) inner stop, (8) stop, (9) outer stop and (10) remap alignment. This output is essential for the GVF generating tool.
+
         cd ~/Structural_Variant_Comparison_run_directory/
         python merge_data.py    # creates sub-directory merge_data with file for each study under ~/dbVar
 
