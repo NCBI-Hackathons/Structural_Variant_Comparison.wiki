@@ -57,8 +57,8 @@ Dependencies: HTSeq, pandas
 --outdir output_directory                      
 
 The output directory will contain, eg: 
-1) duplication_dbVar.gvf with dbVar variant_calls with variant_type of duplication.  Files of this type will be annotated by gvf_annotation.py with RefSeq2 in the annotation step below
-2) dbVar variant files, 1 per var_type for visualization
+* 1) duplication_dbVar.gvf with dbVar variant_calls with variant_type of duplication.  Files of this type will be annotated by gvf_annotation.py with RefSeq2 in the annotation step below
+* 2) dbVar variant files, 1 per var_type for visualization
 
 **Command line example:**
 python make_gvf_and_bedgraph.py  -r GRCh38.chrom.sizes -v ~/files_dir/variant_calls.txt -o ~/output_directory
