@@ -17,6 +17,8 @@
 
 ## 4.  Install Python packages from requirements.txt in virtualenv
 
+Please note that this step may take a fairly long time depending on how many packages are not already present.
+
         pip install -r ~/Structural_Variant_Comparison/py/requirements.txt
 
 ## 5.  Create human dbVar dump
