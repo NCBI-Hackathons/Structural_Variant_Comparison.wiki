@@ -210,7 +210,7 @@ In this example the annotation is done with RefSeq genes.  Annotations form othe
 
 ## 13. Convert RGR GVF to sequence viewer wig file:gvfToWig
 
-** Description: **
+**Description:**
 Convert gvf files to the wiggle format to be viewable as a histogram track on the sequence viewer to show the frequency of the regions across studies in genomic context.
 
      <It looks like this is probably accomplished with scripts
