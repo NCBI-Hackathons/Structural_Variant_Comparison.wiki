@@ -1,5 +1,21 @@
 ## Welcome to the Structural_Variant_Comparison wiki!
 
+## Computing and Annotating dbVar Reference Genomic Regions
+NCBI Hackathon 01.04.2016 - 01.06.2016
+ 
+## Overview
+dbVar stores millions of submitted variants as ssv by studies.  Users must download all studies, which can be in the hundreds of files (depending on the organism), in order to compare which region or variant in dbVar is similar or different with their variant data. In addition there are different variant types,  from different platforms, and from different samples, and the submitted variants can be reported as precise or fuzzy locations which can complicate the comparisons. The goal of this project is to create a set of reference genomic regions (RG) across the GRCh38 assembly where the RG is defined as:
+A single variant in a genomic region:  the RG is defined by the start and end of the single variant and RG count = 1
+Multiple variants in the genomic region with shared (overlapping) positions:  The RG boundaries are defined by the start and stop of the non-overlapping and overlapping regions and the RG count = number of overlaps.
+ 
+The benefits of having a defined set of RG are:
+Having a defined genomic region with coordinates and range can improve data exchange, data mining, computation,  and reporting
+Improve searching and matching of genomic coordinates across studies
+Improve aggregation of annotations such as disease and phenotype, frequency, and genomic features that co-locate with a RG.
+Simplify display in sequence viewer as an aggregated histogram or density track from all studies.   Currently dbVar display each study as a track which can be slow to render and difficult to display on small screens.
+
+**Goals**
+
 ## Create a set of Reference Genomic Regions (RGR) across the Reference Genome (RG), based on structural variants in the NCBI dbVar database on the GRCh38 assembly.  
 
 **An RGR is defined as:**
@@ -10,3 +26,14 @@
 ## Annotate the RGR with RefSeq genes. 
 
 Annotations form other sources may of course be used as long as the source contains specific start and stop coordinates for the reference genome in use.  Possible alternate annotation sources to consider: colocated dbSNP RS, ClinVar RSV (Clinical Significance), and other colocated features.
+Generate a GVF file of RG regions as defined above based on GRCh38.  Each region will have a unique ID (RG1, RG2, etc.).   The RG VCF file will  be used as the basis for generating aggregated data, filtering, generating sequence viewer tracks, and for comparison with user data.   
+
+Generate a histogram track for sequence viewer to show the frequency of the regions across studies in genomic context.
+Annotation RG regions with Gene, colocated dbSNP RS and ClinVar RSV, and other colocated features.
+* A tool for filtering RG GVF by variant types, region size, region count, and other parameters.
+* by Chromosome
+* by Variant types
+* other user defined splitting and filtering
+* A tool for user to compare their data with RG GVF and report matching regions of overlap.
+
+
