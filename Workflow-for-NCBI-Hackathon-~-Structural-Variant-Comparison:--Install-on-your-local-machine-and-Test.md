@@ -40,7 +40,7 @@ Please note that this step may take a fairly long time depending on how many pac
 
 make_gvf_and_bedgraph.py, version: 1.0.0.
 
-Description:  This script is to calculate the variant call count for each RG
+**Description:**  This script is to calculate the variant call count for each RG
 based on variant types, and generate GVF and BedGraph files for visualization
 purposes.
 
