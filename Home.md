@@ -4,21 +4,21 @@
 NCBI Hackathon 01.04.2016 - 01.06.2016
  
 ## Overview
-dbVar stores millions of submitted variants as ssv by studies.  In the past users had to download all studies, which can be in the hundreds of files (depending on the organism), in order to compare which region or variant in dbVar is similar or different with their variant data. In addition there are different variant types,  from different platforms, and from different samples, and the submitted variants can be reported as precise or fuzzy locations which can complicate the comparisons. The goal of this project is to create a set of reference genomic regions (RG) across the GRCh38 assembly where the RG is defined as:
-A single variant in a genomic region:  the RG is defined by the start and end of the single variant and RG count = 1
-Multiple variants in the genomic region with shared (overlapping) positions:  The RG boundaries are defined by the start and stop of the non-overlapping and overlapping regions and the RG count = number of overlaps.
+dbVar stores millions of "submitted structural variants" (ssv) by study.  In the past users had to download all studies, which can be in the hundreds of files (depending on the organism), in order to compare which region or variant in dbVar is similar or different with their variant data. In addition there are different variant types,  from different platforms, and from different samples, and the submitted variants can be reported as precise or fuzzy locations which can complicate the comparisons. The goal of this project is to create a set of reference genomic regions (RGR) across the GRCh38 assembly where the RGR is defined as:
+A single variant in a genomic region:  the RGR is defined by the start and end of the single variant and RGR count = 1
+Multiple variants in the genomic region with shared (overlapping) positions:  The RGR boundaries are defined by the start and stop of the non-overlapping and overlapping regions and the RGR count = number of overlaps.
  
-The benefits of having a defined set of RG are:
+The benefits of having a defined set of RGR are:
 Having a defined genomic region with coordinates and range can improve data exchange, data mining, computation,  and reporting
 Improve searching and matching of genomic coordinates across studies
-Improve aggregation of annotations such as disease and phenotype, frequency, and genomic features that co-locate with a RG.
+Improve aggregation of annotations such as disease and phenotype, frequency, and genomic features that co-locate with a RGR.
 Simplify display in sequence viewer as an aggregated histogram or density track from all studies.   Currently dbVar display each study as a track which can be slow to render and difficult to display on small screens.
 
 ## Goals:
 
 ## Create a set of Reference Genomic Regions (RGR) across the Reference Genome (RG), based on structural variants in the NCBI dbVar database on the GRCh38 assembly.  
 
-**An RGR is defined as:**
+**An RGR is:**
 
 * A single variant in a genomic region: the RGR is defined by the start and end of the single variant and RGR observed count = 1
 * Multiple variants in the genomic region with shared (overlapping) positions:  The RGR boundaries are defined by the start and stop of the non-overlapping and overlapping structural variant calls in dbVar, and the RGR observed count = number of overlaps.  (Thus, RGRs do not overlap with each other.)
