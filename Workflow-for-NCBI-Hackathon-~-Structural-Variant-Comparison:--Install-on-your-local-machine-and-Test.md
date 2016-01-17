@@ -197,6 +197,8 @@ _Will convert the shell script part of this step into a wrapper script_
 
 ## 12. Annotate RGR GVF file with genes from RefSeq: gvf_annotation.py
 
+In this example the annotation is done with RefSeq genes.  Annotations form other sources may of course be used as long as they contain specific start and stop coordinates for the reference genome in use. Possible alternate annotation sources to consider: colocated dbSNP RS, ClinVar RSV (Clinical Significance), and other colocated features. 
+
     python gvf_annotation.py ch_grch38_uniq_gene_id.gvf duplication_dbVar.gvf 5 dbVar_duplications_and_RefSeq.gvf
 
     # command line arguments for gvf_annotation.py:
