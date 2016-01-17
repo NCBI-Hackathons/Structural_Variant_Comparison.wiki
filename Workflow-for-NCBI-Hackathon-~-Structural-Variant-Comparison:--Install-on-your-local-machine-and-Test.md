@@ -17,7 +17,7 @@
 
 ## 4.  Install Python packages from requirements.txt in virtualenv
 
-Please note that this step may take a fairly long time depending on how many packages are not already present.
+Please note that this step may take a fairly long time depending on how many packages are not already present on the local machine.
 
         pip install -r ~/Structural_Variant_Comparison/py/requirements.txt
 
@@ -71,7 +71,7 @@ python make_gvf_and_bedgraph.py  -r GRCh38.chrom.sizes -v ~/files_dir/variant_ca
 
 ## 9.  Search and filter Reference Genome (RG) GVF: filter_rg_gvf.py
 
-**Description**:  
+**Description:** 
 Filtering RG GVF by chromosomes, positions, variant types, region size and counts. Output is written in GVF format.
 Version: 1.0.
 
@@ -200,7 +200,10 @@ _Will convert the shell script part of this step into a wrapper script_
         3) max number of gene matches to use in annotation
         4) output file containing dbVar variants and overlapping RefSeq Genes  
 
-## 13. Convert RGR GVF to sequence viewer wig file:
+## 13. Convert RGR GVF to sequence viewer wig file:gvfToWig
+
+** Description: **
+Convert gvf files to the wiggle format to be viewable as a histogram track on the sequence viewer to show the frequency of the regions across studies in genomic context.
 
      <It looks like this is probably accomplished with scripts
       in this directory:
