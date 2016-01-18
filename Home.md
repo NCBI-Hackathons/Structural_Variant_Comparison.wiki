@@ -39,6 +39,8 @@ Annotation RG regions with Gene, colocated dbSNP RS and ClinVar RSV, and other c
 
 Annotations form other sources may of course be used as long as the source contains the specific start and stop coordinates for the reference genome in use.  Possible additional annotation sources to consider: colocated dbSNP RS, ClinVar RSV (Clinical Significance), and other colocated features.
 
+## Generate a histogram track for sequence viewer to show the frequency of the regions across studies in genomic context.
+
 **Reference:**
 The dbVar home page is at:
 
