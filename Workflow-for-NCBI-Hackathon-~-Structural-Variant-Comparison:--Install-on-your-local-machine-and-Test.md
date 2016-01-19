@@ -21,7 +21,7 @@ If you prefer to install the required Python packages "globally" on your system,
 
 ## 4.  Install Python packages from requirements.txt
 
-Please note that this step may take a fairly long time depending on how many packages are not already present on the local machine.  (If using the virtualenv, make sure to install from a window where the virtualenv has been activated.)
+Please note that this step may take a fairly long time depending on how many packages are not already present on the local machine.  (If using the virtualenv, be sure to install from a window where the virtualenv has been activated.)
 
         pip install -r ~/Structural_Variant_Comparison/py/requirements.txt
 
