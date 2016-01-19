@@ -5,7 +5,11 @@
         git clone https://github.com/NCBI-Hackathons/Structural_Variant_Comparison
 
 
-## 2.  Create a virtualenv for Python. If you're not familiar with `virtualenv`, please see http://www.dabapps.com/blog/introduction-to-pip-and-virtualenv-python/
+## 2.  Create a virtualenv for Python. 
+
+If you're not familiar with `virtualenv`, please see http://www.dabapps.com/blog/introduction-to-pip-and-virtualenv-python/.  
+
+If you prefer to install the required Python packages "globally" on your system, please skip to step four.
 
         virtualenv2.7   $HOME/myenv      # create Python 2.7 virtualenv.
 
@@ -208,7 +212,7 @@ In this example the annotation is done with RefSeq genes.  Annotations form othe
         3) max number of gene matches to use in annotation
         4) output file containing dbVar variants and overlapping RefSeq Genes  
 
-## 13. Convert RGR GVF to sequence viewer wig file:gvfToWig
+## 13. Convert RGR GVF to sequence viewer wig file: gvfToWig
 
 **Description:**
 Convert gvf files to the wiggle format to be viewable as a histogram track on the sequence viewer to show the frequency of the regions across studies in genomic context.
