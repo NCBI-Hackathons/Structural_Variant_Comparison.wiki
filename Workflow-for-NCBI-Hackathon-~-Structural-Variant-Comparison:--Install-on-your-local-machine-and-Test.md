@@ -77,7 +77,45 @@ python make_gvf_and_bedgraph.py  -r GRCh38.chrom.sizes -v ~/files_dir/variant_ca
 
 ## 8.  Generate RGR summary statistics: Analytic.py
 
-     <Please provide details of how this code is run.>
+analytics.py
+
+Version: 1.0.0
+
+**Dependencies (Python packages):** pandas, numba, matplotlib, jinja2, seaborn 
+
+**Description:**  Generates some graphs and does some filtering based on whether the variant is seen in multiple studies or not as well as size.  These script can take > 30minutes to run.
+
+**Parameters:** All parameters are defined in config_file
+
+**Input:**
+
+dbVar - Directory with output from merge_data.py
+
+**Output:**
+
+output_dir - Where the output is saved to be run for make_gvf_and_bedgraph.py
+
+report_dir - Where to save the reports to.
+
+
+**Parameters:**
+
+**-max_size:**  The max feature size to be kept.
+
+**-nstudies:**  A variant is filtered is not included unless it is seen in >= X studies.
+
+**-studies_exclude:**  A comma separated string of studies to exclude.
+
+**studies_include:**  A comma separated string of studies to only include.  Defaults to None.
+
+**-type:*  A comma separated string of variant types to include.  Defaults to None.
+
+**-chrom:** A comma separated string of variants on certain chromosomes to include.  Defaults to None.
+
+
+**Command line example:**
+
+python analytics.py config_file
 
 ## 9.  Search and filter Reference Genome (RG) GVF: filter_rg_gvf.py
 
@@ -215,15 +253,16 @@ In this example the annotation is done with RefSeq genes.  Annotations form othe
 ## 13. Convert RGR GVF to sequence viewer wig file: gvfToWig
 
 **Description:**
-Convert gvf files to the wiggle format to be viewable as a histogram track on the sequence viewer to show the frequency of the regions across studies in genomic context.
 
-     <It looks like this is probably accomplished with scripts
-      in this directory:
-        ubuntu:~/Structural_Variant_Comparison/scripts$
-      Please provide details on how these scripts should be run.>
+Convert gvf files produced by make_gvf_and_bedgraph.py to the wiggle format to be viewable as a histogram track on the sequence viewer to show the frequency of the regions across studies in genomic context.
+
+**Source (GitHub):**
+https://github.com/NCBI-Hackathons/Structural_Variant_Comparison/blob/master/scripts/gvfToWig
+
+**Command line example:**
+
+grep -v "^#" input.gvf | ./gvfToWig > output.wig
 
 ## 14. Load wig file into SViewer to show histogram of RGR against GRCh38 reference genome
 
       Will provide instructions
-
-## 15. Any other steps that we should add? 
