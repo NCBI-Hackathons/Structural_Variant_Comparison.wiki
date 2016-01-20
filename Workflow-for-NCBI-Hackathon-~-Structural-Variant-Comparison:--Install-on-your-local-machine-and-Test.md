@@ -78,7 +78,7 @@ The output directory will contain, eg:
 **Command line example:**
 python make_gvf_and_bedgraph.py  -r GRCh38.chrom.sizes -v ~/files_dir/variant_calls.txt -o ~/output_directory
 
-**Issues to address:**
+**Issue, eg:**
 estd21
 sys:1: DtypeWarning: Columns (2) have mixed types. Specify dtype option on import or set low_memory=False.
 
