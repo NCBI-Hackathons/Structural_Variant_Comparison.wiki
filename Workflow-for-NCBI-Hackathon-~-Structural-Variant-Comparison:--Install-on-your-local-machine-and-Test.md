@@ -4,6 +4,7 @@
         cd ${HOME}
         git clone https://github.com/NCBI-Hackathons/Structural_Variant_Comparison
 
+**Issue:**  This projct workflow is still undergoing testing and development as of 01/20/16.
 
 ## 2.  Create a virtualenv for Python. 
 
@@ -24,6 +25,8 @@ If you prefer to install the required Python packages "globally" on your system,
 Please note that this step may take a fairly long time depending on how many packages are not already present on the local machine.  (If using the virtualenv, be sure to install from a window where the virtualenv has been activated.)
 
         pip install -r ~/Structural_Variant_Comparison/py/requirements.txt
+
+**Issue:**  Need to update requirements.txt to include all necessary packages. 
 
 ## 5.  Create human dbVar dump
 
