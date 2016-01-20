@@ -112,7 +112,7 @@ report_dir - Where to save the reports to.
 
 **studies_include:**  A comma separated string of studies to only include.  Defaults to None.
 
-**-type:*  A comma separated string of variant types to include.  Defaults to None.
+**-type:**  A comma separated string of variant types to include.  Defaults to None.
 
 **-chrom:** A comma separated string of variants on certain chromosomes to include.  Defaults to None.
 
