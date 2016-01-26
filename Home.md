@@ -1,6 +1,6 @@
 ## Welcome to the Structural_Variant_Comparison wiki!
 
-## Computing and Annotating dbVar Reference Genomic Regions
+## Computing and Annotating dbVar Structural Variant Clusters (SVCs) on a Reference Genome for Data Analysis and Variant Comparison
 NCBI Hackathon 01.04.2016 - 01.06.2016
  
 ## Overview
