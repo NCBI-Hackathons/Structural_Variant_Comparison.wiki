@@ -4,7 +4,7 @@
         cd ${HOME}
         git clone https://github.com/NCBI-Hackathons/Structural_Variant_Comparison
 
-**Issue:**  This projct workflow is still undergoing testing and development as of 01/20/16.
+**Issue:**  This projct workflow is still undergoing testing and development as of 01/27/16.
 
 ## 2.  Create a virtualenv for Python. 
 
@@ -49,11 +49,11 @@ This script is for collecting and merging the variant data from dbVar. For each 
         cd ~/Structural_Variant_Comparison_run_directory/
         python merge_data.py    # creates sub-directory merge_data with file for each study under ~/dbVar
 
-## 7.  Generate Reference Genome Region (RGR) GVF and BED files: make_gvf_and_bedgraph.py
+## 7.  Generate Structural Variant Clusters (SVC) GVF and BED files: make_gvf_and_bedgraph.py
 
 make_gvf_and_bedgraph.py, version: 1.0.0.
 
-**Description:**  This script is to calculate the variant call count for each RG
+**Description:**  This script is to calculate the variant call count for each SVC
 based on variant types, and generate GVF and BedGraph files for visualization
 purposes.
 
@@ -82,7 +82,7 @@ python make_gvf_and_bedgraph.py  -r GRCh38.chrom.sizes -v ~/files_dir/variant_ca
 estd21
 sys:1: DtypeWarning: Columns (2) have mixed types. Specify dtype option on import or set low_memory=False.
 
-## 8.  Generate RGR summary statistics: Analytic.py
+## 8.  Generate SVC summary statistics: Analytic.py
 
 analytics.py
 
@@ -244,7 +244,7 @@ _Will convert the shell script part of this step into a wrapper script_
     cat gene2refseq_9606_uniq_gene_id  | tab2gvf.pl -i chr_accession_chr_num > ch_grch38_uniq_gene_id
 
 
-## 12. Annotate RGR GVF file with genes from RefSeq: gvf_annotation.py
+## 12. Annotate SVC GVF file with genes from RefSeq: gvf_annotation.py
 
 In this example the annotation is done with RefSeq genes.  Annotations form other sources may of course be used as long as they contain specific start and stop coordinates for the reference genome in use. Possible alternate annotation sources to consider: colocated dbSNP RS, ClinVar RSV (Clinical Significance), and other colocated features. 
 
@@ -257,7 +257,7 @@ In this example the annotation is done with RefSeq genes.  Annotations form othe
         3) max number of gene matches to use in annotation
         4) output file containing dbVar variants and overlapping RefSeq Genes  
 
-## 13. Convert RGR GVF to sequence viewer wig file: gvfToWig
+## 13. Convert SVC GVF to sequence viewer wig file: gvfToWig
 
 **Description:**
 
@@ -270,6 +270,6 @@ https://github.com/NCBI-Hackathons/Structural_Variant_Comparison/blob/master/scr
 
 grep -v "^#" input.gvf | ./gvfToWig > output.wig
 
-## 14. Load wig file into SViewer to show histogram of RGR against GRCh38 reference genome
+## 14. Load wig file into SViewer to show histogram of SVC against GRCh38 reference genome
 
       Will provide instructions
