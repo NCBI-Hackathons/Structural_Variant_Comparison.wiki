@@ -1,8 +1,9 @@
 ## Workflow Caveats as of 02/26/16
 
+This project workflow is undergoing testing and further development, in an environment other than the one it was initially implemented in, as of 02/26/16.
+
 ## 1.  Clone Structural_Variant_Comparison project from github to run on your local machine
 
-This project workflow is undergoing testing in and further development as of 02/26/16.
 
 ## 2.  Create a virtualenv for Python. 
 
