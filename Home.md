@@ -22,6 +22,7 @@ The benefits of having a defined set of SVC are:
 
 * A single variant in a genomic region: the SVC is defined by the start and end of the single variant and SVC observed count = 1
 * Multiple variants in the genomic region with shared (overlapping) positions:  The SVC boundaries are defined by the start and stop of the non-overlapping and overlapping structural variant calls in dbVar, and the SVC observed count = number of overlaps.  (Thus, SVCs do not overlap with each other.)
+* No variants in a genomic region: SVC created to show non-variant regions in the genome, count = 0.  
 
 ## Annotate the SVC with RefSeq genes. 
 
