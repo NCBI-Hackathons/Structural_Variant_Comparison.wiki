@@ -22,7 +22,7 @@ This project workflow is undergoing testing and further development, in an envir
 
 ## 7.  Generate Structural Variant Clusters (SVC) GVF and BED files: make_gvf_and_bedgraph.py
 
-The make_gvf_and_bedgraph.py script sometimes generates SVCs that although they have variants, have count=0.  This is not an expected result and is being looked at. 
+The make_gvf_and_bedgraph.py script sometimes generates SVCs that although they have variants, have count=0.  This is not an expected result, and in one instance was found to be due to two SVCs that overlapped by a single base pair.  Looking to correct this. 
 
 ## 8.  Generate SVC summary statistics: Analytic.py
 
