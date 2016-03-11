@@ -12,14 +12,14 @@ tar -zcvf functional_test_case_make_gvf_and_bedgraph_nstd45.tar.gz functional_te
 
 ## 4. Create a directory for the test output:
 
-mkdir functional_test_case_ouput_directory 
+mkdir functional_test_case_ouput 
 
 ## 5. Run the functional test case, a simplified version of step seven of the above workflow, as follows:
 
-python ./Structural_Variant_Comparison/py/make_gvf_and_bedgraph.py -r ./Structural_Variant_Comparison/ref/GRCh38_chrom_size.txt -v functional_test_case_make_gvf_and_bedgraph/functional_test_case_sample_input -o functional_test_case_ouput_directory &> functional_test_case_ouput_directory/log_make_gvf_and_bedgraph_functional_test_case
+python ./Structural_Variant_Comparison/py/make_gvf_and_bedgraph.py -r ./Structural_Variant_Comparison/ref/GRCh38_chrom_size.txt -v functional_test_case_make_gvf_and_bedgraph/functional_test_case_sample_input -o functional_test_case_ouput &> functional_test_case_ouput/log_make_gvf_and_bedgraph_functional_test_case
 
 ## 6.  Compare test generated files with sample files 
-Compare files generated in ./functional_test_case_ouput_directory with
+Compare files generated in ./functional_test_case_ouput directory with
 files of the same name in ./functional_test_case_make_gvf_and_bedgraph.  
 If no difference is found, the test is a success.  If differences are found, 
 please check the log file in the functional_test_case_ouput_directory for 
