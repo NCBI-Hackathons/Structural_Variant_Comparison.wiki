@@ -26,8 +26,6 @@ Please note that this step may take a fairly long time depending on how many pac
 
         pip install -r ~/Structural_Variant_Comparison/py/requirements.txt
 
-**Issue:**  Need to update requirements.txt to include all necessary packages. 
-
 ## 5.  Create human dbVar dump
 
     Download study variant_call tab.gz files from dbVar ftp site:
