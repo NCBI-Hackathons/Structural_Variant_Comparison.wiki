@@ -18,12 +18,14 @@ mkdir functional_test_case_ouput_directory
 
 python ./Structural_Variant_Comparison/py/make_gvf_and_bedgraph.py -r ./Structural_Variant_Comparison/ref/GRCh38_chrom_size.txt -v functional_test_case_make_gvf_and_bedgraph/functional_test_case_sample_input -o functional_test_case_ouput_directory &> functional_test_case_ouput_directory/log_make_gvf_and_bedgraph_functional_test_case
 
-## 6.  Compare the files generated in ./functional_test_case_ouput_directory with
+## 6.  Compare test generated files with sample files 
+Compare files generated in ./functional_test_case_ouput_directory with
 files of the same name in ./functional_test_case_make_gvf_and_bedgraph.  
-If no difference is found, the test is a success.  If differences are found 
+If no difference is found, the test is a success.  If differences are found, 
 please check the log file in the functional_test_case_ouput_directory for 
 possible clues.
 
-## 7.  If the test was a success please consider performing steps five through 
+## 7.  Next steps
+If the test was a success please consider performing steps five through 
 seven of the workflow.  After this is accomplished you may then wish to continue 
 with steps 10 through 14 of the workflow. 
