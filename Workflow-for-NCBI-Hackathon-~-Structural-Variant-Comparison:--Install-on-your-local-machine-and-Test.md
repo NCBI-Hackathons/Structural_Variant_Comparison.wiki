@@ -4,7 +4,7 @@
         cd ${HOME}
         git clone https://github.com/NCBI-Hackathons/Structural_Variant_Comparison
 
-**Issue:**  This projct workflow is still undergoing testing and development as of 01/27/16.
+**Note:**  This project workflow is undergoing continued testing and development as of 03/11/16.
 
 ## 2.  Create a virtualenv for Python. 
 
@@ -221,8 +221,6 @@ Collect all translocations of larger than 3kb on chromosome X and Y within a ran
 
 ## 10. Create file of chr_accession and chr_num
 
-_Will convert this step into a script_
-
     copy paste chr accession data from following url into file: chr_accession_hash
     http://www.ncbi.nlm.nih.gov/projects/genome/assembly/grc/human/data/
 
@@ -230,8 +228,6 @@ _Will convert this step into a script_
 
 
 ## 11. Create Annotation GVF file from RefSeq gene: tab2gvf.pl
-
-_Will convert the shell script part of this step into a wrapper script_
 
     wget ftp://ftp.ncbi.nih.gov/gene/DATA/gene2refseq.gz
     zgrep -P '^9606\t' gene2refseq.gz > ~/gene2refseq_9606_data
@@ -270,4 +266,5 @@ grep -v "^#" input.gvf | ./gvfToWig > output.wig
 
 ## 14. Load wig file into SViewer to show histogram of SVC against GRCh38 reference genome
 
-      Will provide instructions
+      NCBI Sequence Viewer documentation is found at:
+https://www.ncbi.nlm.nih.gov/tools/sviewer/
