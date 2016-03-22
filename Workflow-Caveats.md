@@ -27,7 +27,7 @@ The make_gvf_and_bedgraph.py script sometimes generates SVCs that although they 
 
 ### B. Data dependent start stop issue
 
-Found data for nstd45 that the make_gvf_and_bedfile.py can't handle correctly as the data currently exists:
+Found data for nstd45 that make_gvf_and_bedfile.py does not handle correctly:
 
 Note that the data contain two nssvs with the same accession due to First/Second Pass.  Also note that the Second Pass is wholly contained within the location of the first pass.
 
@@ -36,7 +36,7 @@ Note that the data contain two nssvs with the same accession due to First/Second
 > nssv1184531     copy number loss        14                      105605043 106766076                       Second Pass
 
 
-Found that renaming the second pass (by appending "b") fixes, and the start and stops seem close to correct in the SVCs -- the first start and stop, and the second start (in bold without italics) should be one less, and that the other coordinates (bold italics) are correct:
+Found that renaming the ssv accession for the second pass record (by appending "b") partially fixes the problem.  The start and stops seem close to correct in the SVCs -- the first start and stop, and the second start (in bold without italics) should be one less, and that the other coordinates (bold italics) are correct:
 
 > chr14   dbVar   copy_number_loss        **105583664       105605043**       .  .       .       ID=21;count=1;SSV=set(['nssv1184531'])
 
@@ -45,6 +45,9 @@ Found that renaming the second pass (by appending "b") fixes, and the start and 
 
 > chr14   dbVar   copy_number_loss        _**106766077       106881350**_       .  .       .       ID=23;count=1;SSV=set(['nssv1184531'])
 
+### C. DtypeWarning
+E.g. for estd21:
+`sys:1: DtypeWarning: Columns (2) have mixed types. Specify dtype option on import or set low_memory=False.`
 
 ## 8.  Generate SVC summary statistics: Analytic.py
 
