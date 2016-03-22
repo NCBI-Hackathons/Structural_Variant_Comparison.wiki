@@ -76,9 +76,7 @@ The output directory will contain, eg:
 **Command line example:**
 python make_gvf_and_bedgraph.py  -r GRCh38.chrom.sizes -v ~/files_dir/variant_calls.txt -o ~/output_directory
 
-**Issue, eg:**
-estd21
-sys:1: DtypeWarning: Columns (2) have mixed types. Specify dtype option on import or set low_memory=False.
+**Caveats:** [Please see caveats for this step here.](https://github.com/NCBI-Hackathons/Structural_Variant_Comparison/wiki/Workflow-Caveats)
 
 ## 8.  Generate SVC summary statistics: Analytic.py
 
