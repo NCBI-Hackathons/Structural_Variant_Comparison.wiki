@@ -38,12 +38,11 @@ Note that the data contain two nssvs with the same accession due to First/Second
 
 Found that renaming the ssv accession for the second pass record (by appending "b") partially fixes the problem.  The start and stops seem close to correct in the SVCs -- the first start and stop, and the second start (in bold without italics) should be one less, and that the other coordinates (bold italics) are correct:
 
-> chr14   dbVar   copy_number_loss        **105583664       105605043**       .  .       .       ID=21;count=1;SSV=set(['nssv1184531'])
+> chr14   dbVar   copy_number_loss        **105583664       105605043**  .  .  .     ID=21;count=1;SSV=set(['nssv1184531'])
 
-> chr14   dbVar   copy_number_loss        **105605044**       **_106766076_**
-       .  .       .       ID=22;count=2;SSV=set(['nssv1184531', 'nssv1184531b'])    
+> chr14   dbVar   copy_number_loss        **105605044**       **_106766076_** .  .  .       ID=22;count=2;SSV=set(['nssv1184531', 'nssv1184531b'])    
 
-> chr14   dbVar   copy_number_loss        _**106766077       106881350**_       .  .       .       ID=23;count=1;SSV=set(['nssv1184531'])
+> chr14   dbVar   copy_number_loss        _**106766077       106881350**_   . . .     ID=23;count=1;SSV=set(['nssv1184531'])
 
 ### C. DtypeWarning
 E.g. for estd21:
