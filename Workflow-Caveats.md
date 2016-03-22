@@ -22,7 +22,29 @@ This project workflow is undergoing testing and further development, in an envir
 
 ## 7.  Generate Structural Variant Clusters (SVC) GVF and BED files: make_gvf_and_bedgraph.py
 
-The make_gvf_and_bedgraph.py script sometimes generates SVCs that although they have variants, have count=0.  This is not an expected result, and in one instance was found to be due to two SVCs that overlapped by a single base pair.  Looking to correct this. 
+### A. SVC has count=0 but includes ssvs. 
+The make_gvf_and_bedgraph.py script sometimes generates SVCs that although they have variants, have count=0.  This is not an expected result, and in one instance was found to be due to two SVCs that overlapped by a single base pair.  
+
+### B. Data dependent start stop issue
+
+Found data for nstd45 that the make_gvf_and_bedfile.py can't handle correctly as the data currently exists:
+
+Note that the data contain two nssvs with the same accession due to First/Second Pass.  Also note that the Second Pass is wholly contained within the location of the first pass.
+
+> nssv1184531     copy number loss        14                      105583663 106881350                       First Pass
+
+> nssv1184531     copy number loss        14                      105605043 106766076                       Second Pass
+
+
+Found that renaming the second pass (by appending "b") fixes, and the start and stops seem close to correct in the SVCs -- the first start and stop, and the second start (in bold without italics) should be one less, and that the other coordinates (bold italics) are correct:
+
+> chr14   dbVar   copy_number_loss        **105583664       105605043**       .  .       .       ID=21;count=1;SSV=set(['nssv1184531'])
+
+> chr14   dbVar   copy_number_loss        **105605044**       **_106766076_**
+       .  .       .       ID=22;count=2;SSV=set(['nssv1184531', 'nssv1184531b'])    
+
+> chr14   dbVar   copy_number_loss        _**106766077       106881350**_       .  .       .       ID=23;count=1;SSV=set(['nssv1184531'])
+
 
 ## 8.  Generate SVC summary statistics: Analytic.py
 
