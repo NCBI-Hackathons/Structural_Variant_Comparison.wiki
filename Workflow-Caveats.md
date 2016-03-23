@@ -48,6 +48,10 @@ Found that renaming the ssv accession for the second pass record (by appending "
 E.g. for estd21:
 `sys:1: DtypeWarning: Columns (2) have mixed types. Specify dtype option on import or set low_memory=False.`
 
+### D. Placements on NT_ accessions
+
+> The gvf and wig files only do not include placements on NT_ accessions
+
 ## 8.  Generate SVC summary statistics: Analytic.py
 
 
