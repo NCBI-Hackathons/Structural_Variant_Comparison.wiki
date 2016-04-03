@@ -30,11 +30,7 @@ Please note that this step may take a fairly long time depending on how many pac
 
     Download study variant_call tab.gz files from dbVar ftp site:
 
-      ftp://ftp.ncbi.nlm.nih.gov/pub/dbVar/data/Homo_sapiens/by_study/
-
-    to local directory ~/dbvar:
-
-      ~/dbvar/Homo_sapiens/by_study/*/tab/*variant_call.*.germline.tab.gz
+      download_data.py
 
 ## 6.  Merge human dbVar dump files for all studies (default), or by study_id: merge_data.py
 
