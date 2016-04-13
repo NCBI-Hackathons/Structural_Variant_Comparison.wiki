@@ -1,7 +1,8 @@
-** Please note: ** 
-The symbol "$" represents the command line prompt.  The string "(myenv)$" is the virtualenv command line prompt.
-This workflow has only been tested in a Linux envrionment, ie CentOS7, and ubuntu.  
-The workflow has only been tested using the virtualenv shown in step two -- as opposed to installing the packages globally.
+** Please note:** 
+The symbol "$" represents the command line prompt.  
+The string "(myenv)$" is the virtualenv command line prompt.
+This workflow has only been tested in a Linux envrionment, ie CentOS7, and ubuntu in AWS.  
+The workflow has been tested using the virtualenv shown in step two, but not installing the packages globally.
 
 ## 1.  Clone Structural_Variant_Comparison project from github to run on your local machine
 
