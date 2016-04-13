@@ -1,51 +1,58 @@
+** Please note: ** 
+The symbol "$" represents the command line prompt.  The string "(myenv)$" is the virtualenv command line prompt.
+This workflow has only been tested in a Linux envrionment, ie CentOS7, and ubuntu.  
+The workflow has only been tested using the virtualenv shown in step two -- as opposed to installing the packages globally.
 
 ## 1.  Clone Structural_Variant_Comparison project from github to run on your local machine
 
-        cd ${HOME}
-        git clone https://github.com/NCBI-Hackathons/Structural_Variant_Comparison
+        $ cd ${HOME}
+        $ git clone https://github.com/NCBI-Hackathons/Structural_Variant_Comparison
 
-**Note:**  This project workflow is undergoing continued testing and development as of 03/11/16.
+**Note:**  This project workflow is undergoing continued testing and development as of 04/13/16.
 
 ## 2.  Create a virtualenv for Python. 
 
 If you're not familiar with `virtualenv`, please see http://www.dabapps.com/blog/introduction-to-pip-and-virtualenv-python/.  
 
-If you prefer to install the required Python packages "globally" on your system, please skip to step four.
+If you prefer to install the required Python packages "globally" on your system, please skip to step four. 
 
-        virtualenv2.7   $HOME/myenv      # create Python 2.7 virtualenv.
+Create Python 2.7 virtualenv:
+
+        $ virtualenv2.7 $HOME/myenv      
 
 
-## 3.  Activate virtualenv
+## 3.  Activate virtualenv.  (Note: to later deactivate virtualenv just run the command: deactivate)
 
-        source ~/myenv/bin/activate             # note: to deactivate virtualenv just type: deactivate
+        $ source ~/myenv/bin/activate
+        (myenv)$     
 
 
 ## 4.  Install Python packages from requirements.txt
 
 Please note that this step may take a fairly long time depending on how many packages are not already present on the local machine.  (If using the virtualenv, be sure to install from a window where the virtualenv has been activated.)
 
-        pip install -r ~/Structural_Variant_Comparison/py/requirements.txt
+      (myenv)$ pip install -r ~/Structural_Variant_Comparison/py/requirements.txt
 
 ## 5.  Create human dbVar dump
 
-    Download study variant_call tab.gz files from dbVar ftp site:
+    Download study variant_call tab.gz files from dbVar ftp site.  This command will create a sub-directory called dbvar which will contain the newly downloaded files:
 
-      download_data.py
+      (myenv)$ cd ~/Structural_Variant_Comparison/
+      (myenv)$ ~/py/download_data.py
 
 ## 6.  Merge human dbVar dump files for all studies (default), or by study_id: merge_data.py
-
-merge_data.py, version: 1.0.
 
 **Description:**
 
 This script is for collecting and merging the variant data from dbVar. For each study, variant data remap (and submitted) on reference genome GRCh38 is collected and put in a TAB delimited file. Output consists of 10 columns: (1) variant accession id, (2) variant type, (3) chromosome number, (4) outer start, (5) start, (6) inner start, (7) inner stop, (8) stop, (9) outer stop and (10) remap alignment. This output is essential for the GVF generating tool.
+Create sub-directory merge_data with file for each study under ./dbVar
 
-        cd ~/Structural_Variant_Comparison_run_directory/
-        python merge_data.py    # creates sub-directory merge_data with file for each study under ~/dbVar
+
+        (myenv)$ python ./py/merge_data.py    
 
 ## 7.  Generate Structural Variant Clusters (SVC) GVF and BED files: make_gvf_and_bedgraph.py
 
-make_gvf_and_bedgraph.py, version: 1.0.0.
+        (myenv)$ ./py/make_gvf_and_bedgraph.py
 
 **Description:**  This script is to calculate the variant call count for each SVC
 based on variant types, and generate GVF and BedGraph files for visualization
