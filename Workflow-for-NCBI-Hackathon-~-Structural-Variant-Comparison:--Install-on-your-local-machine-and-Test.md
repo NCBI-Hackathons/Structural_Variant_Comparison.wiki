@@ -39,7 +39,7 @@ Please note that this step may take a fairly long time depending on how many pac
 Download study variant_call tab.gz files from dbVar ftp site.  This command will create a sub-directory called dbvar which will contain the newly downloaded files:
 
       (myenv)$ cd ~/Structural_Variant_Comparison/
-      (myenv)$ ~/py/download_data.py
+      (myenv)$ python ./py/download_data.py
 
 ## 6.  Merge human dbVar dump files for all studies (default), or by study_id: merge_data.py
 
@@ -53,7 +53,7 @@ Create sub-directory merge_data with file for each study under ./dbVar
 
 ## 7.  Generate Structural Variant Clusters (SVC) GVF and BED files: make_gvf_and_bedgraph.py
 
-        (myenv)$ ./py/make_gvf_and_bedgraph.py
+        (myenv)$ python ./py/make_gvf_and_bedgraph.py
 
 **Description:**  This script is to calculate the variant call count for each SVC
 based on variant types, and generate GVF and BedGraph files for visualization
