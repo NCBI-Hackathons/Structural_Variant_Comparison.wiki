@@ -39,7 +39,7 @@ Please note that this step may take a fairly long time depending on how many pac
 Download study variant_call tab.gz files from dbVar ftp site.  This command will create a sub-directory called dbvar which will contain the newly downloaded files:
 
       (myenv)$ cd ~/Structural_Variant_Comparison/
-      (myenv)$ python ./py/download_data.py
+      (myenv)$ ./py/download_data.py
 
 ## 6.  Merge human dbVar dump files for all studies (default), or by study_id: merge_data.py
 
@@ -48,12 +48,12 @@ Download study variant_call tab.gz files from dbVar ftp site.  This command will
 This script is for collecting and merging the variant data from dbVar. For each study, variant data remap (and submitted) on reference genome GRCh38 is collected and put in a TAB delimited file. Output consists of 10 columns: (1) variant accession id, (2) variant type, (3) chromosome number, (4) outer start, (5) start, (6) inner start, (7) inner stop, (8) stop, (9) outer stop and (10) remap alignment. This output is essential for the GVF generating tool.
 Create sub-directory merge_data with file for each study under ./dbVar
 
-        (myenv)$ python ./py/merge_data.py    
+        (myenv)$ ./py/merge_data.py    
 
 
 ## 7.  Generate Structural Variant Clusters (SVC) GVF and BED files: make_gvf_and_bedgraph.py
 
-        (myenv)$ python ./py/make_gvf_and_bedgraph.py
+        (myenv)$ ./py/make_gvf_and_bedgraph.py
 
 **Description:**  This script is to calculate the variant call count for each SVC
 based on variant types, and generate GVF and BedGraph files for visualization
