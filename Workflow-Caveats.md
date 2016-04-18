@@ -1,31 +1,13 @@
-## Workflow Caveats as of 03/22/16
+## Workflow Caveats as of 04/18/16
 
-This project workflow is undergoing testing and further development, in an environment other than the one it was initially implemented in.
+This project workflow is undergoing testing and further development.
 
-## 1.  Clone Structural_Variant_Comparison project from github to run on your local machine
+### Step 7.  Generate Structural Variant Clusters (SVC) GVF and BED files: make_gvf_and_bedgraph.py
 
-
-## 2.  Create a virtualenv for Python. 
-
-
-## 3.  Activate virtualenv
-
-
-## 4.  Install Python packages from requirements.txt
-
-
-## 5.  Create human dbVar dump
-
-
-## 6.  Merge human dbVar dump files for all studies (default), or by study_id: merge_data.py
-
-
-## 7.  Generate Structural Variant Clusters (SVC) GVF and BED files: make_gvf_and_bedgraph.py
-
-### A. SVC has count=0 but includes ssvs. 
+#### A. SVC has count=0 but includes ssvs. 
 The make_gvf_and_bedgraph.py script sometimes generates SVCs that although they have variants, have count=0.  This is not an expected result, and in one instance was found to be due to two SVCs that overlapped by a single base pair.  
 
-### B. Data dependent start stop issue
+#### B. Data dependent start stop issue
 
 Found data for nstd45 that make_gvf_and_bedfile.py does not handle correctly:
 
@@ -44,31 +26,12 @@ Found that renaming the ssv accession for the second pass record (by appending "
 
 > chr14   dbVar   copy_number_loss        _**106766077       106881350**_   . . .     ID=23;count=1;SSV=set(['nssv1184531'])
 
-### C. DtypeWarning
-E.g. for estd21:
-`sys:1: DtypeWarning: Columns (2) have mixed types. Specify dtype option on import or set low_memory=False.`
+#### C. DtypeWarning
+E.g. for estd21:  
 
-### D. Placements on NT_ accessions
+  `sys:1: DtypeWarning: Columns (2) have mixed types. Specify dtype option on import or set low_memory=False.`
+
+#### D. Placements on NT_ accessions
 
 > The gvf and wig files only do not include placements on NT_ accessions
-
-## 8.  Generate SVC summary statistics: Analytic.py
-
-
-## 9.  Search and filter Reference Genome (RG) GVF: filter_rg_gvf.py
-
-
-## 10. Create file of chr_accession and chr_num
-
-
-## 11. Create Annotation GVF file from RefSeq gene: tab2gvf.pl
-
-
-## 12. Annotate SVC GVF file with genes from RefSeq: gvf_annotation.py
-
-
-## 13. Convert SVC GVF to sequence viewer wig file: gvfToWig
-
-
-## 14. Load wig file into SViewer to show histogram of SVC against GRCh38 reference genome
 
