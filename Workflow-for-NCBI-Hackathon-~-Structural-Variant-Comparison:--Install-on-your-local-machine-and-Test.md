@@ -37,7 +37,7 @@ Please note that this step may take a fairly long time depending on how many pac
 
 ## 5.  Create human dbVar dump
 
-Download study variant_call tab.gz files from dbVar ftp site.  This command will create a sub-directory called dbvar which will contain the newly downloaded files:
+Download study variant_call tsv.gz files from dbVar ftp site.  This command will create a sub-directory called dbvar which will contain the newly downloaded files:
 
       (myenv)$ cd ~/Structural_Variant_Comparison/
       (myenv)$ ./py/download_data.py
